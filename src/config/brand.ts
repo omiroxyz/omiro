@@ -2,7 +2,7 @@
 // To publish the token contract address, replace CA below. Anything that is not 0x + 40 hex reads as "not launched yet".
 
 /** Contract address of $OMIRO on Robinhood Chain. */
-const CA: string = "TBA";
+const CA: string = "0x59fd5b3ecac39068920bc1210d79cbea336cfade";
 /** True once the domain serves this site. While false, pages carry noindex. */
 export const DOMAIN_LIVE: boolean = true;
 /** X account without the @. Empty hides every X link. */

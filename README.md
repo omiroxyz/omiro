@@ -15,7 +15,7 @@ This repository is the code of the OMIRO site and contract. It runs at https://o
 - **What a sealed message can cost.** Our server cannot see whether a message switches on the provider's web search, and the provider offers no setting to forbid it. So the most a message can cost by the provider's public router code and price list, $0.79, is set aside before it is sent. That rests on their code and prices, so the daily ceilings are targets, not guarantees.
 - **Without a usage report.** If part of a paid answer came but the provider's report did not, the message costs a fixed $0.0042. Without an answer it costs nothing.
 - **The operator key is ours.** It can charge every limit that was signed for it, in full. The contract owner cannot use such a limit for another operator or payee.
-- **What nothing here claims.** Answers can be wrong and are not financial advice. Usage numbers come from the provider's report and are not proven. There has been no outside review. $OMIRO has no published address yet, nothing here needs it, and it has no promised value.
+- **What nothing here claims.** Answers can be wrong and are not financial advice. Usage numbers come from the provider's report and are not proven. There has been no outside review. $OMIRO is live, nothing here needs it, and it has no promised value.
 
 ## Layout
 
@@ -116,7 +116,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$OMIRO is the OMIRO token on Robinhood Chain. Contract address: published on https://omiro.xyz/token first. It has no promised value. A discount, larger daily limits and larger models are a Concept, not built, and withdrawing credit will never depend on the token.
+$OMIRO is the OMIRO token on Robinhood Chain. Contract address: `0x59fd5b3ecac39068920bc1210d79cbea336cfade`, also on https://omiro.xyz/token. Other tokens with this name are not ours. It has no promised value. A discount, larger daily limits and larger models are a Concept, not built, and withdrawing credit will never depend on the token.
 
 ## Deploy your own
 
